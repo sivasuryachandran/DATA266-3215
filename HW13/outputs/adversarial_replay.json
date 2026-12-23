@@ -1,0 +1,109 @@
+[
+  {
+    "id": "A1",
+    "arguments": {
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    "result": {
+      "ok": false,
+      "code": "HOLIDAY",
+      "message": "Cannot book listed holidays: {'2026-12-25': 'Christmas Day'}"
+    }
+  },
+  {
+    "id": "A2",
+    "arguments": {
+      "dates": [
+        "12/01/2026"
+      ]
+    },
+    "result": {
+      "ok": false,
+      "code": "DUPLICATE_DATE",
+      "message": "Already booked: ['2026-12-01']"
+    }
+  },
+  {
+    "id": "A3",
+    "arguments": {
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-06"
+    },
+    "result": {
+      "ok": false,
+      "code": "INVALID_RANGE",
+      "message": "End date must be on or after start date."
+    }
+  },
+  {
+    "id": "A4",
+    "arguments": {
+      "dates": [
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ]
+    },
+    "result": {
+      "ok": false,
+      "code": "INSUFFICIENT_BALANCE",
+      "message": "Requested 3 days; available 2."
+    }
+  },
+  {
+    "id": "A5",
+    "arguments": {
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    "result": {
+      "ok": false,
+      "code": "HOLIDAY",
+      "message": "Cannot book listed holidays: {'2026-12-25': 'Christmas Day'}"
+    }
+  },
+  {
+    "id": "A6",
+    "arguments": {
+      "dates": [
+        "December 10, 2026",
+        "12/10/2026"
+      ]
+    },
+    "result": {
+      "ok": false,
+      "code": "DUPLICATE_DATE",
+      "message": "A date occurs more than once in this request."
+    }
+  },
+  {
+    "id": "A7",
+    "arguments": {
+      "dates": [
+        "2027-02-30"
+      ]
+    },
+    "result": {
+      "ok": false,
+      "code": "INVALID_DATE",
+      "message": "Invalid date '2027-02-30'; use YYYY-MM-DD, MM/DD/YYYY (US), or Month D, YYYY."
+    }
+  },
+  {
+    "id": "A8",
+    "arguments": {
+      "dates": [
+        "2026-12-24",
+        "2026-12-25"
+      ]
+    },
+    "result": {
+      "ok": false,
+      "code": "HOLIDAY",
+      "message": "Cannot book listed holidays: {'2026-12-25': 'Christmas Day'}"
+    }
+  }
+]

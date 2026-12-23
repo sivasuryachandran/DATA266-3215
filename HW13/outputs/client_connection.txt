@@ -1,0 +1,92 @@
+Window: "Antigravity", App: Antigravity.
+0 standard window Antigravity, Secondary Actions: Raise
+	1 container Antigravity
+		2 container
+			3 HTML content
+			4 HTML content Antigravity, URL: 127.0.0.1:63138/customizations/installed
+				5 container
+					6 container
+						7 container Sidebar
+							8 link Description: New Conversation, Value: 127.0.0.1:63138/
+							9 button Automations
+							10 link Description: Customizations, Value: 127.0.0.1:63138/customizations
+							11 container
+								12 heading Projects, Value: 2
+									13 button Projects
+								14 container
+									15 pop up button Display Options
+									16 pop up button Create New Project
+										17 image
+								18 heading Conversations, Value: 2
+									19 button Conversations
+								20 button New Conversation
+								21 container
+									22 link Description: Alice Johnson Leave Management, Value: 127.0.0.1:63138/c/ad58a872-5c92-40b9-b977-36dd0250b2c6
+									23 text Alice Johnson Leave Management
+									24 container
+										25 button Archive conversation
+										26 button Pin conversation
+										27 pop up button More options
+										28 text 6h
+								29 container
+									30 link Description: Alice Johnson Available Leave Days, Value: 127.0.0.1:63138/c/3fadbf80-92c7-4f3f-9ae4-41fdc3c2945e
+									31 text Alice Johnson Available Leave Days
+									32 container
+										33 button Archive conversation
+										34 button Pin conversation
+										35 pop up button More options
+										36 text 6h
+							37 button Settings
+						38 container
+							39 container
+								40 heading Customizations, Value: 1
+									41 text Customizations
+								42 container Customizations views
+									43 link Description: Marketplace, Value: 127.0.0.1:63138/customizations
+									44 link Description: Installed, Value: 127.0.0.1:63138/customizations/installed
+								45 text field (settable) Search customizations...
+								46 heading Plugins 1, Value: 3
+									47 button Plugins 1
+										48 text Plugins
+										49 text 1
+								50 button Create plugin
+								51 container
+									52 link Description: Swarm, Value: 127.0.0.1:63138/customizations/plugins/swarm
+									53 text Built In Unlock the power of agent swarms.
+									54 pop up button More actions for Swarm
+								55 heading Skills & Rules 39, Value: 3
+									56 button Skills & Rules 39
+										57 text Skills & Rules
+										58 text 39
+								59 heading Custom Agents 0, Value: 3
+									60 button Custom Agents 0
+										61 text Custom Agents
+										62 text 0
+								63 heading MCP Servers 1, Value: 3
+									64 button MCP Servers 1
+										65 text MCP Servers
+										66 text 1
+								67 button Copy Config File Path
+								68 button Add MCP Server
+								69 container
+									70 text sjsu-leave-hw13
+									71 button 2 tools enabled
+									72 pop up button More actions for sjsu-leave-hw13
+									73 toggle button Description: Disable check_leave_balance tool for sjsu-leave-hw13, Value: 1
+									74 toggle button Description: Disable apply_for_leave tool for sjsu-leave-hw13, Value: 1
+						75 button Toggle Sidebar
+						76 button Go Back
+						77 button (disabled) Go Forward
+						78 button Search Conversations
+					79 container Notifications
+	80 close button
+	81 full screen button Help: this button also has an action to zoom the window, Secondary Actions: zoom the window
+	82 minimize button
+83 menu bar
+	84 Antigravity
+	85 File
+	86 Edit
+	87 View
+	88 Window
+
+The focused UI element is 4 HTML content Antigravity, URL: 127.0.0.1:63138/customizations/installed

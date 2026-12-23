@@ -1,0 +1,34 @@
+{
+  "results": [
+    {
+      "ok": false,
+      "code": "DUPLICATE_DATE",
+      "message": "Already booked: ['2026-12-01']"
+    },
+    {
+      "ok": true,
+      "approved_dates": [
+        "2026-12-01"
+      ],
+      "employee_id": "E001",
+      "name": "Alice Johnson",
+      "remaining_days": 2,
+      "history": [
+        "2026-11-20",
+        "2026-12-01"
+      ],
+      "data_source": "SYNTHETIC TEST FIXTURE. Required employee dataset and holiday_calendar were absent from Demo_export.zip. Not official SJSU data."
+    }
+  ],
+  "final": {
+    "ok": true,
+    "employee_id": "E001",
+    "name": "Alice Johnson",
+    "remaining_days": 2,
+    "history": [
+      "2026-11-20",
+      "2026-12-01"
+    ],
+    "data_source": "SYNTHETIC TEST FIXTURE. Required employee dataset and holiday_calendar were absent from Demo_export.zip. Not official SJSU data."
+  }
+}

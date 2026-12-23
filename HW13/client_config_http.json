@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "sjsu-leave-hw13": {
+      "url": "http://127.0.0.1:8765/mcp"
+    }
+  }
+}

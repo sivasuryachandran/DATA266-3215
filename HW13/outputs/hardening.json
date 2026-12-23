@@ -1,0 +1,27 @@
+{
+  "query": "Book Alice Johnson on 11/20/2026; it is written differently from the date in history.",
+  "method": "Deterministic argument replay, not an observed model conversation",
+  "before": {
+    "ok": true,
+    "balance": 2,
+    "history": [
+      "2026-11-20",
+      "11/20/2026"
+    ]
+  },
+  "after": {
+    "ok": false,
+    "code": "DUPLICATE_DATE",
+    "message": "Already booked: ['2026-11-20']"
+  },
+  "final": {
+    "ok": true,
+    "employee_id": "E001",
+    "name": "Alice Johnson",
+    "remaining_days": 3,
+    "history": [
+      "2026-11-20"
+    ],
+    "data_source": "SYNTHETIC TEST FIXTURE. Required employee dataset and holiday_calendar were absent from Demo_export.zip. Not official SJSU data."
+  }
+}

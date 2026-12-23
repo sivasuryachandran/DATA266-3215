@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "sjsu-leave-hw13": {
+      "command": "/Users/sivasuryachandran/Documents/Fall26/DATA 266/DATA266-3215/DATA266-3215-github/HW13/.venv/bin/python",
+      "args": [
+        "/Users/sivasuryachandran/Documents/Fall26/DATA 266/DATA266-3215/DATA266-3215-github/HW13/server.py"
+      ],
+      "env": {
+        "LEAVE_DATA": "/Users/sivasuryachandran/Documents/Fall26/DATA 266/DATA266-3215/DATA266-3215-github/HW13/data/fixture.json",
+        "LEAVE_AUDIT": "/Users/sivasuryachandran/Documents/Fall26/DATA 266/DATA266-3215/DATA266-3215-github/HW13/outputs/client_audit.jsonl"
+      }
+    }
+  }
+}

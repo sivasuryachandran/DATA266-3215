@@ -1,0 +1,9 @@
+{
+  "provenance": "SYNTHETIC TEST FIXTURE. Required employee dataset and holiday_calendar were absent from Demo_export.zip. Not official SJSU data.",
+  "employees": [
+    {"id": "E001", "name": "Alice Johnson", "balance": 3, "history": ["2026-11-20"]},
+    {"id": "E002", "name": "Bob Smith", "balance": 1, "history": []},
+    {"id": "E003", "name": "Carol Lee", "balance": 0, "history": []}
+  ],
+  "holiday_calendar": {"2026-12-25": "Christmas Day", "2027-01-01": "New Year's Day"}
+}
